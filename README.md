@@ -2,9 +2,9 @@
 
 ### Computer Engineering Student | AI/ML | Software Development | Research
 
-An aspiring engineer interested in the intersection of computational systems, artificial intelligence, scientific research, and human thought.
+An aspiring engineer interested in the intersection of computational systems, artificial intelligence, scientific research and human thought.
 
-I enjoy developing practical software solutions, exploring machine learning methodologies, and building digital platforms that make technical knowledge more accessible.
+I enjoy developing practical software solutions, exploring machine learning methodologies and building digital platforms that make technical knowledge more accessible.
 
 ---
 
