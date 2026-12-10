@@ -76,6 +76,6 @@ A currency conversion project focused on practical financial calculations and ex
 
 ---
 
-*Building at the intersection of technology, research, and ideas.*
+*Building at the intersection of technology, research and ideas.*
 
 © Prasiddhi B
