@@ -73,6 +73,7 @@ A currency conversion project focused on practical financial calculations and ex
 ## Connect
 
 - GitHub: [@prasiddhij](https://github.com/prasiddhij)
+- LinkedIn: [Prasiddhi Borgaonkar](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a)
 - Email: [prasiddhikshi@gmail.com](mailto:prasiddhikshi@gmail.com)
 
 ---
