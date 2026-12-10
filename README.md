@@ -1,6 +1,6 @@
 # Prasiddhi Borgaonkar
 
-### Computer Engineering Student | AI/ML | Software Development | Research
+### Computer Engineering Student | AI/ML | Software Development | Interdisciplinary Research
 
 An aspiring engineer interested in the intersection of computational systems, artificial intelligence, scientific research and human thought.
 
