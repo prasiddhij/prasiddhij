@@ -2,8 +2,6 @@
 
 # Prasiddhi Borgaonkar
 
-**Computer Engineering · Artificial Intelligence · Software Development**
-
 </div>
 
 ---
