@@ -43,7 +43,12 @@ A machine learning project exploring student performance prediction through supe
 
 ### 3. Real INR
 
-A currency conversion project focused on practical financial calculations and exchange-rate information.
+A currency-conversion and quantitative research platform for practical financial calculations and exchange-rate analysis.
+
+- Multi-horizon USD/INR rolling-origin evaluation across 3,058 daily reference-rate observations.
+- Historical-drift forecasts benchmarked against a zero-return random-walk baseline at 1-, 5- and 20-observation horizons.
+- Bootstrap uncertainty intervals and reproducible validation reports, with automated GitHub Actions testing.
+- Provider-fee assumptions are explicitly illustrative; reference rates are not execution quotes or verified live provider tariffs.
 
 [View Repository](https://github.com/prasiddhij/RealINR)
 
