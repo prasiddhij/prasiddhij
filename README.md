@@ -22,7 +22,7 @@ Artificial intelligence and machine learning · Data science and predictive mode
 
 ### [Real INR](https://github.com/prasiddhij/RealINR)
 
-*A currency-conversion and quantitative research platform.*
+A currency-conversion and quantitative research platform.
 
 The project examines USD/INR reference-rate behaviour through reproducible evaluation and practical financial calculations.
 
@@ -40,7 +40,7 @@ The evaluation emphasises transparent baselines, out-of-sample assessment and un
 
 ### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
 
-*An applied machine-learning study of student performance prediction.*
+An applied machine-learning study of student performance prediction.
 
 - Random Forest regression.
 - Synthetic dataset generation.
@@ -56,7 +56,7 @@ The project brings together a data-generation workflow, a supervised learning pi
 
 ### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
 
-*An educational platform for computer science and allied engineering students.*
+An educational platform for computer science and allied engineering students.
 
 - Structured study materials and academic resources.
 - Engineering project repository.
