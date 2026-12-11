@@ -68,16 +68,6 @@ The platform is intended to bring learning resources, project exploration and re
 
 </details>
 
-## Technologies & Methodologies
-
-| Area | Technologies |
-|---|---|
-| Languages | Python, JavaScript, HTML5, CSS3 |
-| Machine learning | Scikit-learn, Random Forest |
-| Data | Pandas, NumPy |
-| Web development | Responsive design, Vanilla JavaScript |
-| Tools and platforms | Git, GitHub, Streamlit, Cloudflare |
-
 ## Current Enquiries
 
 - Developing more rigorous and useful machine-learning applications.
