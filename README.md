@@ -27,12 +27,7 @@ The project examines USD/INR reference-rate behaviour through reproducible evalu
 - Bootstrap uncertainty intervals, validation reports and automated GitHub Actions testing.
 - Provider-fee assumptions are illustrative; reference rates are not execution quotes or verified live provider tariffs.
 
-<details>
-<summary>Research and implementation notes</summary>
-
 The evaluation emphasises transparent baselines, out-of-sample assessment and uncertainty rather than presenting forecasts as certainty. The repository contains the implementation and supporting project documentation.
-
-</details>
 
 ### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
 
@@ -43,12 +38,7 @@ An applied machine-learning study of student performance prediction.
 - Model evaluation using MAE, RMSE and R².
 - Interactive prediction dashboard.
 
-<details>
-<summary>Methods and components</summary>
-
 The project brings together a data-generation workflow, a supervised learning pipeline and an interactive interface for exploring model predictions.
-
-</details>
 
 ### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
 
