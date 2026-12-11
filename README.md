@@ -12,7 +12,7 @@
 
 ## Profile
 
-My interests lie at the intersection of computation and analytical inquiry with a particular appreciation for the humanities. I develop software and explore machine learning methods while building digital tools that make technical knowledge more accessible.
+My interests centre on computational inquiry and its intersections with machine learning and the humanities. I develop software and digital platforms that translate technical ideas into clear and accessible applications.
 
 ## Areas of Interest
 
