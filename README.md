@@ -68,7 +68,7 @@ The platform is intended to bring learning resources, project exploration and re
 
 </details>
 
-## Technical Toolkit
+## Technologies & Methodologies
 
 | Area | Technologies |
 |---|---|
