@@ -13,6 +13,7 @@
 ## Profile
 
 Computer Engineering student working across applied machine learning, quantitative modelling and software development.
+
 Interested in computational problem-solving, predictive systems and the design of reliable software architectures. Focused on building technically substantive projects grounded in analytical reasoning and practical implementation.
 
 ## Technical Focus
