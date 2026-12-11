@@ -87,6 +87,6 @@ The platform is intended to bring learning resources, project exploration and re
 - Exploring research-led engineering problems.
 - Designing accessible educational technologies.
 
-## Elsewhere
+## Contact
 
 [GitHub repositories](https://github.com/prasiddhij?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a) · [Email](mailto:prasiddhikshi@gmail.com)
