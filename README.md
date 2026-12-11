@@ -59,12 +59,7 @@ An educational platform for computer science and allied engineering students.
 - Research paper collection.
 - Interactive learning features.
 
-<details>
-<summary>Platform overview</summary>
-
-The platform is intended to bring learning resources, project exploration and research discovery into one accessible environment.
-
-</details>
+The platform brings learning resources, project exploration and research discovery into one accessible environment.
 
 ## Current Enquiries
 
