@@ -4,8 +4,6 @@
 
 **Computer Engineering · Artificial Intelligence · Software Development**
 
-*An interest in the systems we build, the models we trust, and the ideas that shape them.*
-
 [GitHub](https://github.com/prasiddhij) · [LinkedIn](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a) · [Email](mailto:prasiddhikshi@gmail.com)
 
 </div>
@@ -94,13 +92,3 @@ The platform is intended to bring learning resources, project exploration and re
 ## Elsewhere
 
 [GitHub repositories](https://github.com/prasiddhij?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a) · [Email](mailto:prasiddhikshi@gmail.com)
-
----
-
-<div align="center">
-
-*Building with curiosity; evaluating with care.*
-
-© Prasiddhi B
-
-</div>
