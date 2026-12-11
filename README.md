@@ -16,7 +16,7 @@ Interested in computational problem-solving, predictive systems and the design o
 
 ## Selected Work
 
-### [Real INR](https://github.com/prasiddhij/RealINR)
+### **Real INR** · [Repository](https://github.com/prasiddhij/RealINR)
 
 A currency-conversion and quantitative research platform.
 
@@ -34,7 +34,7 @@ The evaluation emphasises transparent baselines, out-of-sample assessment and un
 
 </details>
 
-### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
+### **Student Exam Performance Predictor** · [Repository](https://github.com/prasiddhij/student-exam-performance-predictor)
 
 An applied machine-learning study of student performance prediction.
 
@@ -50,7 +50,7 @@ The project brings together a data-generation workflow, a supervised learning pi
 
 </details>
 
-### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
+### **EtudiantAssist** · [Repository](https://github.com/prasiddhij/etudiantassist)
 
 An educational platform for computer science and allied engineering students.
 
