@@ -12,7 +12,8 @@
 
 ## Profile
 
-Interested in applying computational methods to complex problems. My work focuses on software development and applied machine learning with particular attention to system design and the evaluation of data-driven methods.
+Computer Engineering student working across applied machine learning, quantitative modelling and software development.
+Interested in computational problem-solving, predictive systems and the design of reliable software architectures. Focused on building technically substantive projects grounded in analytical reasoning and practical implementation.
 
 ## Technical Focus
 
