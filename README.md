@@ -4,8 +4,6 @@
 
 **Computer Engineering · Artificial Intelligence · Software Development**
 
-[GitHub](https://github.com/prasiddhij) · [LinkedIn](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a) · [Email](mailto:prasiddhikshi@gmail.com)
-
 </div>
 
 ---
