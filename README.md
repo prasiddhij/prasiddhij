@@ -10,7 +10,7 @@
 
 ---
 
-## Profile
+## About Me
 
 Computer Engineering student working across applied machine learning, quantitative modelling and software development.
 
