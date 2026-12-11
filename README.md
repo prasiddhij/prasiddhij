@@ -16,10 +16,6 @@ Computer Engineering student working across applied machine learning, quantitati
 
 Interested in computational problem-solving, predictive systems and the design of reliable software architectures. Focused on building technically substantive projects grounded in analytical reasoning and practical implementation.
 
-## Technical Focus
-
-Artificial intelligence and machine learning · Data science and predictive modelling · Software engineering and system design · Web development · Human-computer interaction · Computational and interdisciplinary research.
-
 ## Selected Work
 
 ### [Real INR](https://github.com/prasiddhij/RealINR)
