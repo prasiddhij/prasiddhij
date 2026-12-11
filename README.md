@@ -12,7 +12,7 @@
 
 ## Profile
 
-My work focuses on software development and applied machine learning. I am particularly interested in building useful systems and exploring how computational methods can address practical and analytical problems.
+An interest in computational methods informs work across software development and applied machine learning with an emphasis on designing robust systems and investigating complex analytical problems.
 
 ## Areas of Interest
 
