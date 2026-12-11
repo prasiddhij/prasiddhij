@@ -12,9 +12,9 @@
 
 ## Profile
 
-I am interested in the meeting point of computation, analytical inquiry and the humanities. My work so far has centred on developing software, experimenting with machine-learning methods, and building digital tools that make technical knowledge more accessible.
+My interests lie at the intersection of computation and analytical inquiry with a particular appreciation for the humanities. I develop software and explore machine learning methods while building digital tools that make technical knowledge more accessible.
 
-I value considered design, methodological clarity and the distinction between what a model demonstrates and what the evidence can support.
+I approach engineering with an emphasis on thoughtful design and methodological rigour. I am interested not only in what a model can demonstrate but also in what the available evidence can reliably establish.
 
 ## Areas of Interest
 
