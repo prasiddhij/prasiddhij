@@ -77,4 +77,4 @@ The platform is intended to bring learning resources, project exploration and re
 
 ## Contact
 
-[GitHub repositories](https://github.com/prasiddhij?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a) · [Email](mailto:prasiddhikshi@gmail.com)
+[GitHub repositories](https://github.com/prasiddhij?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prasiddhi-borgaonkar-7a94a042a) · [Substack](https://substack.com/@prasiddhiborgaonkar) · [Email](mailto:prasiddhikshi@gmail.com)
