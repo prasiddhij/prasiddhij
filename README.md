@@ -12,7 +12,7 @@
 
 ## Profile
 
-I am interested in applying computational methods to complex problems. My work focuses on software development and applied machine learning with particular attention to system design and the evaluation of data-driven methods.
+Interested in applying computational methods to complex problems. My work focuses on software development and applied machine learning with particular attention to system design and the evaluation of data-driven methods.
 
 ## Areas of Interest
 
