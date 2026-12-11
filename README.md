@@ -14,8 +14,6 @@
 
 My interests lie at the intersection of computation and analytical inquiry with a particular appreciation for the humanities. I develop software and explore machine learning methods while building digital tools that make technical knowledge more accessible.
 
-I approach engineering with an emphasis on thoughtful design and methodological rigour. I am interested not only in what a model can demonstrate but also in what the available evidence can reliably establish.
-
 ## Areas of Interest
 
 Artificial intelligence and machine learning · Data science and predictive modelling · Software engineering and system design · Web development · Human-computer interaction · Computational and interdisciplinary research.
