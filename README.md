@@ -12,7 +12,7 @@
 
 ## Profile
 
-An interest in computational methods informs work across software development and applied machine learning with an emphasis on designing robust systems and investigating complex analytical problems.
+The work centres on software development and applied machine learning with particular attention to computational problem-solving, system design and the evaluation of data-driven methods.
 
 ## Areas of Interest
 
