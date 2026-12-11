@@ -14,7 +14,7 @@
 
 Interested in applying computational methods to complex problems. My work focuses on software development and applied machine learning with particular attention to system design and the evaluation of data-driven methods.
 
-## Areas of Interest
+## Technical Focus
 
 Artificial intelligence and machine learning · Data science and predictive modelling · Software engineering and system design · Web development · Human-computer interaction · Computational and interdisciplinary research.
 
