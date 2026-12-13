@@ -58,8 +58,6 @@ A comprehensive, static-first engineering education platform for computer scienc
 
 Built with HTML5, CSS3 and vanilla JavaScript. The application is static-first and uses browser localStorage for device-local data; it does not claim account synchronisation or a production backend. Playwright and axe-core support automated accessibility checks.
 
-[Source code and project documentation](https://github.com/prasiddhij/etudiantassist)
-
 ## Current Enquiries
 
 - Developing more rigorous and useful machine-learning applications.
