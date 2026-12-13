@@ -31,14 +31,18 @@ The evaluation prioritises transparent baselines, out-of-sample assessment and u
 
 ### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
 
-An applied machine-learning study of student performance prediction.
+An end-to-end machine-learning project for exploring student performance prediction, from dataset validation and model evaluation to interactive inference.
 
-- Random Forest regression.
-- Synthetic dataset generation.
-- Model evaluation using MAE, RMSE and R².
-- Interactive prediction dashboard.
+- Random Forest regression with a reproducible training pipeline and exported browser-compatible model artifacts.
+- Synthetic dataset generation with schema, completeness, numeric-type, range and duplicate checks.
+- Holdout evaluation and shuffled five-fold cross-validation using MAE, RMSE and R².
+- Comparative analysis of Linear Regression, Random Forest, Extra Trees and Gradient Boosting, alongside a mean-baseline benchmark.
+- Repeated permutation feature-importance analysis to examine the contribution of input variables.
+- Interactive prediction dashboard and client-side batch prediction from CSV, with input validation, result previews and CSV export.
+- Automated tests and a GitHub Actions workflow for validation, model training and artifact checks.
+- Model card, dataset-validation documentation and explicit notes on data provenance and responsible interpretation.
 
-The project brings together a data-generation workflow, a supervised learning pipeline and an interactive interface for exploring model predictions.
+The current experiments use synthetic data. Their metrics are useful for checking the pipeline and comparing methods under the generated data process; they do not establish accuracy on real student populations or support consequential educational decisions. External datasets can be supplied for further evaluation.
 
 ### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
 
