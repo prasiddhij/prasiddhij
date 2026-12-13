@@ -46,7 +46,6 @@ The current experiments use synthetic data. Their metrics are useful for checkin
 
 ### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
 
-[Live website](https://prasiddhij.github.io/etudiantassist/)
 
 A comprehensive, static-first engineering education platform for computer science and allied engineering students. It brings academic resources, active learning, interactive engineering tools, research workflows and structured project development into one environment.
 
