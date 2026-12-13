@@ -21,11 +21,13 @@ A currency-conversion and quantitative research platform.
 The project examines USD/INR reference-rate behaviour through reproducible evaluation and practical financial calculations.
 
 - Multi-horizon, rolling-origin evaluation across 3,058 daily reference-rate observations.
-- Historical-drift forecasts compared with a zero-return random-walk baseline at 1-, 5- and 20-observation horizons.
-- Bootstrap uncertainty intervals, validation reports and automated GitHub Actions testing.
-- Provider-fee assumptions are illustrative; reference rates are not execution quotes or verified live provider tariffs.
+- Forecast benchmarks evaluated against a zero-return random-walk baseline at 1-, 5- and 20-observation horizons, including a trailing historical-return benchmark.
+- Error analysis using MAE and RMSE, directional accuracy, interval coverage and paired bootstrap comparisons.
+- Reproducible validation outputs with dataset fingerprints, machine-readable exports and automated GitHub Actions checks.
+- A browser-based validation workbench for examining user-supplied historical rate data and recording prospective forecasts.
+- Provider-fee evidence register that distinguishes illustrative assumptions from independently documented tariffs.
 
-The evaluation emphasises transparent baselines, out-of-sample assessment and uncertainty rather than presenting forecasts as certainty. The repository contains the implementation and supporting project documentation.
+The evaluation prioritises transparent baselines, out-of-sample assessment and uncertainty. Provider assumptions remain explicitly unverified until supported by current, scoped evidence; reference rates are not executable exchange quotes. The repository includes the validation protocol, empirical methodology and data dictionary.
 
 ### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
 
