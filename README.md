@@ -60,10 +60,10 @@ Built with HTML5, CSS3 and vanilla JavaScript. The application is static-first a
 
 ## Current Enquiries
 
-- Developing more rigorous and useful machine-learning applications.
-- Improving software architecture, testing and code quality.
-- Exploring research-led engineering problems.
-- Designing accessible educational technologies.
+- **Quantitative modelling:** evaluating forecasting methods through transparent baselines, out-of-sample testing and reproducible statistical analysis.
+- **Machine-learning systems:** improving model validation, feature analysis, data quality controls and the reliability of end-to-end prediction pipelines.
+- **Engineering software:** developing interactive tools and accessible academic workflows with maintainable front-end architecture.
+- **Research practice:** strengthening literature discovery, evidence assessment, technical documentation and reproducible experimentation.
 
 ## Contact
 
