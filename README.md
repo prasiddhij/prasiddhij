@@ -44,7 +44,9 @@ An end-to-end machine-learning project for exploring student performance predict
 
 The current experiments use synthetic data. Their metrics are useful for checking the pipeline and comparing methods under the generated data process; they do not establish accuracy on real student populations or support consequential educational decisions. External datasets can be supplied for further evaluation.
 
-### [EtudiantAssist](https://prasiddhij.github.io/etudiantassist/)
+### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
+
+[Live website](https://prasiddhij.github.io/etudiantassist/)
 
 A comprehensive, static-first engineering education platform for computer science and allied engineering students. It brings academic resources, active learning, interactive engineering tools, research workflows and structured project development into one environment.
 
