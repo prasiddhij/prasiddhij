@@ -44,16 +44,21 @@ An end-to-end machine-learning project for exploring student performance predict
 
 The current experiments use synthetic data. Their metrics are useful for checking the pipeline and comparing methods under the generated data process; they do not establish accuracy on real student populations or support consequential educational decisions. External datasets can be supplied for further evaluation.
 
-### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
+### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist) · [Live website](https://prasiddhij.github.io/etudiantassist/)
 
-An educational platform for computer science and allied engineering students.
+A comprehensive, static-first engineering education platform for computer science and allied engineering students. It brings academic resources, active learning, interactive engineering tools, research workflows and structured project development into one environment.
 
-- Structured study materials and academic resources.
-- Engineering project repository.
-- Research paper collection.
-- Interactive learning features.
+- **Academic Centre:** subject and resource discovery across four engineering branches, with 44 authored formative questions, topic-based practice and local practice history. Questions are formative and are not represented as official previous-year papers.
+- **Engineering Workspace:** study planning, due dates, priorities, completion tracking, academic analytics, CSV export and a versioned JSON backup and merge-import workflow.
+- **Engineering Laboratory:** interactive tools for matrices, numerical methods, resistor networks, force resolution, fibre optics, number systems, logic gates and data structures, with formulas and assumptions stated.
+- **Research Centre:** scholarly discovery, literature-review notes, a literature matrix and citation drafting. DOI-backed records remain subject to metadata review; local review declarations are not independent verification.
+- **Project Studio:** ten structured project briefs with problem statements, objectives, prerequisites, architecture, implementation sequences, testing strategies and limitations.
+- **Persistent study tools:** searchable resources, subject guides and PDFs, bookmarks, project milestones and theme preferences.
+- **Responsive interface:** mobile-friendly navigation and layouts with light and dark themes.
 
-The platform brings learning resources, project exploration and research discovery into one accessible environment.
+Built with HTML5, CSS3 and vanilla JavaScript. The application is static-first and uses browser localStorage for device-local data; it does not claim account synchronisation or a production backend. Playwright and axe-core support automated accessibility checks.
+
+[Explore the live platform](https://prasiddhij.github.io/etudiantassist/) · [Read the project documentation](https://github.com/prasiddhij/etudiantassist#readme)
 
 ## Current Enquiries
 
