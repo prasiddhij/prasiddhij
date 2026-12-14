@@ -16,48 +16,40 @@ Interested in computational problem-solving, predictive systems and the design o
 
 ### [Real INR](https://github.com/prasiddhij/RealINR)
 
-A currency-conversion and quantitative research platform.
+A quantitative currency platform for USD/INR analysis, reproducible forecasting benchmarks and transparent financial calculations.
 
-The project examines USD/INR reference-rate behaviour through reproducible evaluation and practical financial calculations.
+- Evaluates 3,058 daily reference-rate observations across multiple forecast horizons.
+- Compares forecasts with transparent baselines using MAE, RMSE, directional accuracy and interval coverage.
+- Includes reproducible validation exports, automated checks and a browser-based research workbench.
+- Documents methodology, data provenance and provider-fee evidence limitations.
 
-- Multi-horizon, rolling-origin evaluation across 3,058 daily reference-rate observations.
-- Forecast benchmarks evaluated against a zero-return random-walk baseline at 1-, 5- and 20-observation horizons, including a trailing historical-return benchmark.
-- Error analysis using MAE and RMSE, directional accuracy, interval coverage and paired bootstrap comparisons.
-- Reproducible validation outputs with dataset fingerprints, machine-readable exports and automated GitHub Actions checks.
-- A browser-based validation workbench for examining user-supplied historical rate data and recording prospective forecasts.
-- Provider-fee evidence register that distinguishes illustrative assumptions from independently documented tariffs.
-
-The evaluation prioritises transparent baselines, out-of-sample assessment and uncertainty. Provider assumptions remain explicitly unverified until supported by current, scoped evidence; reference rates are not executable exchange quotes. The repository includes the validation protocol, empirical methodology and data dictionary.
+Reference rates are not executable exchange quotes, and unverified provider fees remain illustrative.
 
 ### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
 
-An end-to-end machine-learning project for exploring student performance prediction, from dataset validation and model evaluation to interactive inference.
+An end-to-end machine-learning project for student performance prediction, covering data validation, model comparison and interactive inference.
 
-- Random Forest regression with a reproducible training pipeline and exported browser-compatible model artifacts.
-- Synthetic dataset generation with schema, completeness, numeric-type, range and duplicate checks.
-- Holdout evaluation and shuffled five-fold cross-validation using MAE, RMSE and R².
-- Comparative analysis of Linear Regression, Random Forest, Extra Trees and Gradient Boosting, alongside a mean-baseline benchmark.
-- Repeated permutation feature-importance analysis to examine the contribution of input variables.
-- Interactive prediction dashboard and client-side batch prediction from CSV, with input validation, result previews and CSV export.
-- Automated tests and a GitHub Actions workflow for validation, model training and artifact checks.
-- Model card, dataset-validation documentation and explicit notes on data provenance and responsible interpretation.
+- Random Forest pipeline with reproducible training and browser-compatible model artifacts.
+- Synthetic-data validation and holdout plus five-fold cross-validation.
+- Benchmarks Linear Regression, Random Forest, Extra Trees and Gradient Boosting using MAE, RMSE and R².
+- Includes permutation feature importance, an interactive dashboard and CSV batch predictions.
+- Automated tests, GitHub Actions, a model card and data-validation documentation.
 
-The current experiments use synthetic data. Their metrics are useful for checking the pipeline and comparing methods under the generated data process; they do not establish accuracy on real student populations or support consequential educational decisions. External datasets can be supplied for further evaluation.
+Experiments use synthetic data and do not establish real-world student prediction accuracy or suitability for consequential decisions.
 
 ### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
 
 
-A comprehensive, static-first engineering education platform for computer science and allied engineering students. It brings academic resources, active learning, interactive engineering tools, research workflows and structured project development into one environment.
+A static-first engineering education platform for computer science and allied branches, combining academic resources, interactive tools, research workflows and project guidance.
 
-- **Academic Centre:** subject and resource discovery across four engineering branches, with 44 authored formative questions, topic-based practice and local practice history. Questions are formative and are not represented as official previous-year papers.
-- **Engineering Workspace:** study planning, due dates, priorities, completion tracking, academic analytics, CSV export and a versioned JSON backup and merge-import workflow.
-- **Engineering Laboratory:** interactive tools for matrices, numerical methods, resistor networks, force resolution, fibre optics, number systems, logic gates and data structures, with formulas and assumptions stated.
-- **Research Centre:** scholarly discovery, literature-review notes, a literature matrix and citation drafting. DOI-backed records remain subject to metadata review; local review declarations are not independent verification.
-- **Project Studio:** ten structured project briefs with problem statements, objectives, prerequisites, architecture, implementation sequences, testing strategies and limitations.
-- **Persistent study tools:** searchable resources, subject guides and PDFs, bookmarks, project milestones and theme preferences.
-- **Responsive interface:** mobile-friendly navigation and layouts with light and dark themes.
+- Academic resources and formative practice across four engineering branches.
+- Study planning, progress tracking, analytics and data export.
+- Interactive engineering tools for mathematics, mechanics, electronics and computing.
+- Research discovery, literature-review tools and citation drafting.
+- Structured project briefs, searchable resources, bookmarks and milestones.
+- Responsive interface with light and dark themes.
 
-Built with HTML5, CSS3 and vanilla JavaScript. The application is static-first and uses browser localStorage for device-local data; it does not claim account synchronisation or a production backend. Playwright and axe-core support automated accessibility checks.
+Built with HTML5, CSS3 and vanilla JavaScript. Uses browser localStorage for device-local data, with Playwright and axe-core accessibility checks.
 
 ## Current Enquiries
 
