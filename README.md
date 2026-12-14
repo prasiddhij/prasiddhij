@@ -2,6 +2,8 @@
 
 # Prasiddhi Borgaonkar
 
+![Profile Views](https://komarev.com/ghpvc/?username=prasiddhij&label=Profile%20views&color=0e75b6&style=flat)
+
 </div>
 
 ---
@@ -38,7 +40,6 @@ An end-to-end machine-learning project for student performance prediction, cover
 Experiments use synthetic data and do not establish real-world student prediction accuracy or suitability for consequential decisions.
 
 ### [EtudiantAssist](https://github.com/prasiddhij/etudiantassist)
-
 
 A static-first engineering education platform for computer science and allied branches, combining academic resources, interactive tools, research workflows and project guidance.
 
