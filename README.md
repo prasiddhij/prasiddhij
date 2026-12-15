@@ -14,16 +14,18 @@ Interested in computational problem-solving, predictive systems and the design o
 
 ## Selected Work
 
-### [Real INR](https://github.com/prasiddhij/RealINR)
+### [REALINR](https://github.com/prasiddhij/RealINR)
 
-A quantitative currency platform for USD/INR analysis, reproducible forecasting benchmarks and transparent financial calculations.
+A research-oriented USD/INR payout intelligence platform for Indian freelancers. REALINR combines exchange-rate analysis, forecasting research and transparent payout-cost modelling to help users understand the components that affect cross-border income.
 
-- Evaluates 3,058 daily reference-rate observations across multiple forecast horizons.
-- Compares forecasts with transparent baselines using MAE, RMSE, directional accuracy and interval coverage.
-- Includes reproducible validation exports, automated checks and a browser-based research workbench.
-- Documents methodology, data provenance and provider-fee evidence limitations.
+- **Exchange-rate research:** analyses historical USD/INR reference-rate observations and publishes reproducible forecasts across multiple horizons.
+- **Forecast evaluation:** benchmarks models against transparent baselines using MAE, RMSE, directional accuracy and interval coverage.
+- **Payout-cost workbench:** models fixed, percentage-based and tiered fee structures, with configurable assumptions and a breakdown of estimated deductions.
+- **Provider comparison:** organises fee assumptions for services including Wise, Skydo, Payoneer, PayPal and SWIFT, while distinguishing sourced facts from items awaiting independent verification.
+- **Reliability and validation:** includes automated tests, input and response validation, API safeguards and reproducible research outputs.
+- **Tax methodology:** documents the distinction between GST on underlying services, GST on provider fees and other payout deductions, with professional review clearly identified as pending.
 
-Reference rates are not executable exchange quotes, and unverified provider fees remain illustrative.
+REALINR is an analytical and educational tool, not a payment provider or tax adviser. Reference rates are not executable exchange quotes. Provider-fee estimates remain illustrative until verified against current account- and corridor-specific evidence; GST treatment requires qualified professional review.
 
 ### [Student Exam Performance Predictor](https://github.com/prasiddhij/student-exam-performance-predictor)
 
